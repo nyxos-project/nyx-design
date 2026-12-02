@@ -56,15 +56,26 @@ teal = "#14869a"
 graphite = "#50546c"
 
 [sections.settings]
-home = "teal"
-connections = "blue"
-hardware = "amber"
-personalization = "violet"
-desktop = "pink"
-input = "coral"
-accounts = "green"
-assistant = "teal"
-system = "red"
+# One per Settings category; the legacy four are the Omarchy build's groups.
+home = "#2f6fd6"
+accounts = "#4a67c9"
+appearance = "#7a52c7"
+displays = "#1a7fad"
+desktop = "#c43f5c"
+input = "#4c8526"
+network = "#1a7fad"
+sound = "#a06a14"
+power = "#4c8526"
+security = "#c43f5c"
+apps = "#16857a"
+ai = "#1a7fad"
+storage = "#a06a14"
+system = "#565e8c"
+# Legacy groups
+connections = "#1a7fad"
+hardware = "#a06a14"
+personalization = "#7a52c7"
+assistant = "#1a7fad"
 
 # Each app's sidebar groups after the first (nyx_ui::sidebar::set_section); the first
 # takes the app's accent, and headings from accounts take rotating swatches.
